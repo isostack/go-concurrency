@@ -1,0 +1,16 @@
+mode: set
+hw1/nfa/nfa.go:20.110,22.21 1 1
+hw1/nfa/nfa.go:33.2,34.26 2 1
+hw1/nfa/nfa.go:40.2,43.39 2 1
+hw1/nfa/nfa.go:55.2,55.11 1 1
+hw1/nfa/nfa.go:22.21,23.24 1 1
+hw1/nfa/nfa.go:29.3,29.9 1 1
+hw1/nfa/nfa.go:23.24,26.4 1 1
+hw1/nfa/nfa.go:34.26,37.3 1 1
+hw1/nfa/nfa.go:43.39,45.28 2 1
+hw1/nfa/nfa.go:45.28,51.4 2 1
+hw1/nfa/nfa.go:69.8,76.12 4 1
+hw1/nfa/nfa.go:84.2,84.12 1 1
+hw1/nfa/nfa.go:91.2,91.13 1 1
+hw1/nfa/nfa.go:76.12,82.3 2 1
+hw1/nfa/nfa.go:84.12,88.3 2 1
